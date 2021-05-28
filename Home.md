@@ -108,14 +108,14 @@ none
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- methods using generics parameter are not yet defined.    
+- Define other 14 methods  
 
 <a name="RNs"></a>
 ## Release Notes
 
 ## Version 1.0.0 Release Notes
 * Initial publication
-* Defines as sanitization **15 methods** of **1 class**
+* Defines as sanitization **1 method** of **1 class** : getValidInput(5 parameters)
 
 ## Version 1.1.0 Release Notes
-for future release, if any    
+for future release, if any.      
