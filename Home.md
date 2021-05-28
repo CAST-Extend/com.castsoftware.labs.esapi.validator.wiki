@@ -25,7 +25,7 @@ This extension provides a blackbox file defining additional `sanitization method
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When use AIP 8.3.34 or below, and your JEE application uses OWASP ESAPI Validator interface to sanitize tainted input, and you want to enable User input check Data flow analyzer with accurate results : sanitized data flows are no more reported as violation.       
+When using AIP 8.3.34 or below, and your JEE application uses OWASP ESAPI Validator interface to sanitize tainted input, and you want to enable User input check Data flow analyzer with accurate results : sanitized data flows will be no more reported as violation.       
 For AIP 8.3.35 and above, this extension is not required anymore, as the definition is now integrated in the standard configuration.   
 
 
@@ -39,6 +39,7 @@ The section to look for is starting with the message:
 
 2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**
 
+<extract TOBE>
 
  
 <a name="AIPcompatibility"></a>
