@@ -37,9 +37,8 @@ When a violation for any of the 50 dataflow rule shows a flow stack comprising c
 For instance, the log could OWASP ESAPI Validator methods used by the application, but not defined.     
 The section to look for is starting with the message:    
 
-2019-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**
-
-<extract TOBE>
+2021-05-16 12:15:20,442 INFO  SecurityAnalyzer.BlackboxDynamic BlackboxInputsAndTargets **Method without neither implementation nor definition:**
+![Log extract](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.esapi.validator/main/SecuLogExtractNeither.png)
 
  
 <a name="AIPcompatibility"></a>
